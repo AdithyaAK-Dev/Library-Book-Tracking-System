@@ -1,0 +1,13 @@
+# Ignore compiled executables
+*.exe
+*.out
+*.app
+
+# Ignore object files
+*.o
+*.obj
+
+# Ignore IDE settings (VS Code/Dev-C++)
+.vscode/
+.idea/
+*.layout
